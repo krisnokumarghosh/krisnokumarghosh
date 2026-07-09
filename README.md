@@ -4,7 +4,7 @@
 </p>
 
 
-![Banner](https://github.com/krisnokumarghosh/krisnokumarghosh/blob/bcc2c734947b330d2d1a2c7578982560eee83d8e/image.png)
+![Banner](https://github.com/krisnokumarghosh/krisnokumarghosh/blob/main/image.png?raw=true)
 
 ## About Me
 MERN Stack Developer specializing in Next.js, React, Express, and MongoDB. I build full-stack web applications with clean architecture and modern, responsive interfaces. Currently strengthening my backend and database skills while exploring scalable system design. Open to Frontend/MERN Developer opportunities.
@@ -14,8 +14,6 @@ MERN Stack Developer specializing in Next.js, React, Express, and MongoDB. I bui
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,nextjs,express,mongodb,npm,git,github,vscode,figma" />
-  <img src="https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge&logo=lock&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/HeroUI-000000?style=for-the-badge&logo=react&logoColor=61DAFB" height="48" />
 </p>
 
 
