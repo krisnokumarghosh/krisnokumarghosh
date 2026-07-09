@@ -14,6 +14,8 @@ I am passionate about Web Development and currently learning the MERN Stack. I e
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,nextjs,express,mongodb,npm,git,github,vscode,figma" />
+  <img src="https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge&logo=lock&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/HeroUI-000000?style=for-the-badge&logo=react&logoColor=61DAFB" height="48" />
 </p>
 
 
