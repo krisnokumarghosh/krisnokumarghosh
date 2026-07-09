@@ -7,7 +7,7 @@
 ![Banner](https://github.com/krisnokumarghosh/krisnokumarghosh/blob/bcc2c734947b330d2d1a2c7578982560eee83d8e/image.png)
 
 ## About Me
-I am passionate about Web Development and currently learning the MERN Stack. I enjoy building projects and improving my skills with technologies like React, Tailwind CSS, DaisyUI, Node.js, Express.js, and MongoDB.<br><br>I believe in learning by building real projects, solving problems, and continuously exploring new technologies. My goal is to grow as a Full Stack Developer and create useful, user-friendly web applications.
+MERN Stack Developer specializing in Next.js, React, Express, and MongoDB. I build full-stack web applications with clean architecture and modern, responsive interfaces. Currently strengthening my backend and database skills while exploring scalable system design. Open to Frontend/MERN Developer opportunities.
 
 
 ## Tech Stack
