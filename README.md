@@ -13,7 +13,7 @@ MERN Stack Developer specializing in Next.js, React, Express, and MongoDB. I bui
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,nextjs,express,mongodb,npm,git,github,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,nextjs,express,mongodb,npm,git,github,vscode,figma" />
 </p>
 
 
